@@ -1,0 +1,5 @@
+$ python manage.py createsuperuser
+Email: new@gmail.com
+Full name: newbe
+Password: 123
+Password (again): 123
